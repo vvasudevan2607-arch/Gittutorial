@@ -4,3 +4,7 @@ Tester
 
 manual
 developer
+
+smoke 
+sanity
+regression
